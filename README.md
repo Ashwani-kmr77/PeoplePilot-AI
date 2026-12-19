@@ -16,6 +16,9 @@ PeoplePilot AI is a full-stack HR operations portfolio application built with Re
 - **Notifications and search:** top-bar notification panel surfaces pending leave reviews; global search sends HR/admin to candidate search and employees to policy search.
 - **Authentication and authorization:** employee self-registration, JWT sessions, bcrypt password hashes and role-restricted management APIs. Public registration always creates an Employee account; HR/Admin roles must be assigned by an administrator.
 
+Deployment  LINK = https://people-pilot-ai.vercel.app/
+
+
 ## Technology stack
 
 | Layer | Technology |
